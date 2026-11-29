@@ -1,6 +1,6 @@
 # The Briefing Room
 
-![The Briefing Room social preview](assets/social-preview.svg)
+![Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.](assets/social-preview.png)
 
 Turn messy context into a brief you can think with.
 
@@ -30,7 +30,7 @@ The Briefing Room separates:
 
 ## Install for Claude
 
-Download `briefing-room.skill` from the [latest release](../../releases), then add it through your Skills settings.
+Download [briefing-room.skill](https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill), then add it through your Skills settings.
 
 ## Install for Codex
 
